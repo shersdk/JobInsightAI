@@ -1,5 +1,5 @@
 // DeepSeek API Integration for JobInsightAI
-const DEEPSEEK_API_KEY = "sk-c5b6bc6fdfe34b8aa1da9801479b474b";
+const DEEPSEEK_API_KEY = process.env.DEEPSEEK_API_KEY;
 const DEEPSEEK_API_URL = "https://api.deepseek.com/v1/chat/completions";
 
 export interface RedFlag {
